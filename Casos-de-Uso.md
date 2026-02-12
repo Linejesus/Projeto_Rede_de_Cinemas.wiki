@@ -157,7 +157,7 @@
 | Pré-condição | O sistema deve estar disponível para registro. |
 | Pós-condição | O sistema registra o pagamento.<br>O sistema gera uma confirmação do pagamento. |
 | Fluxo principal | 1. O cliente acessa a funcionalidade "Pagamento".<br>2. O sistema exibe opções de pagamento via API.<br>3. O cliente seleciona "Cartão de Crédito".<br>4. O cliente informa os dados do cartão de crédito.<br>5. O cliente confirma o pagamento.<br>6. O sistema registra o pagamento.  <br>7. O sistema envia uma confirmação do pagamento para o cliente.<br>8. O ingresso é enviado pelo sistema via e-mail para o cliente  |
-| Fluxo Alternativo | 3a. O cliente seleciona “Pix”, o sistema exibe um QR Code e um código de transação.<br>O fluxo retorna para o passo 5 do fluxo principal. |
+| Fluxo Alternativo | 3a. O cliente seleciona “Pix”, o sistema exibe um QR Code e um código de transação.<br>O fluxo retorna para o passo 5 do fluxo principal.<br><br>3a. O cliente recebe o ingresso impresso fisicamente na bilheteria informando o código da compra. |
 | Fluxo Exceção | 5a. Se o pagamento do cliente falhar ou não for autorizado, o sistema exibe mensagem de erro informando que o pagamento não foi concluído.<br>O fluxo retorna ao passo 1 do fluxo principal. |
 
 ---
