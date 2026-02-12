@@ -118,7 +118,7 @@
 | Pré-condição | O sistema deve estar disponível para registro. |
 | Pós-condição | Permite que os dados dos clientes sejam armazenados, criando assim uma conta no sistema. |
 | Fluxo principal | 1. O cliente acessa a funcionalidade "Cadastrar-se".<br>2. O sistema exibe um formulário solicitando nome, data de nascimento, e-mail, CPF, senha, endereço, telefone.<br>3. O cliente preenche os campos obrigatórios.<br>4. O cliente confirma o envio.<br>5. O sistema valida os dados.<br>6. O sistema registra o usuário no banco de dados.<br>7. O sistema envia confirmação para o cliente. |
-| Fluxo Alternativo | 1. Sistema apresenta um formulário solicitando e-mail e senha.<br>2. Cliente preenche as informações obrigatórias (e-mail e senha) e tenta fazer o login.<br>3. Sistema valida o login.<br>4. Caso o login seja valido o cliente pode seguir o fluxo de compra dos assentos que foram selecionados.<br> |
+| Fluxo Alternativo | 1a. O cliente acessa a funcionalidade "Login".<br>2a. O sistema apresenta um formulário solicitando e-mail e senha.<br>3a. Cliente preenche as informações obrigatórias (e-mail e senha) e tenta fazer o login.<br>4a. Sistema valida o login.<br>4. Caso o login seja valido o cliente pode seguir o fluxo de compra dos assentos que foram selecionados.<br> |
 | Fluxo Exceção | 5a. Se o cliente não preencher os campos obrigatórios (nome, data de nascimento, e-mail, CPF, senha, endereço, telefone), o sistema exibe mensagem de erro destacando os campos faltantes.<br>O fluxo retorna ao passo 2 do fluxo principal.<br><br>5b. Se o cliente já possuir cadastro, o sistema exibe mensagem de erro informando que os dados já foram armazenados. |
 
 ---
