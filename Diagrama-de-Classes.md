@@ -1,4 +1,4 @@
 ## Diagrama de Classes
 <br>
 
-<img width="1210" height="1022" alt="Diagrama_Classes" src="https://github.com/user-attachments/assets/ef659954-b154-42af-93c5-549b41a444c7" />
+<img width="1209" height="1022" alt="Diagrama_Classes (1)" src="https://github.com/user-attachments/assets/92a52599-f5de-4a6c-beab-0cfbbc0b839a" />
