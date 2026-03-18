@@ -1,4 +1,5 @@
 ## Diagrama de Sequência
 <br>
 
-<img width="1212" height="8070" alt="Diagrama_Sequencia" src="https://github.com/user-attachments/assets/df3464d6-6e1a-450d-bf57-6955752eb961" />
+
+<img width="1186" height="8260" alt="Diagrama_Sequencia (1)" src="https://github.com/user-attachments/assets/e4ea845c-ceaa-434d-8d5e-28097c082fb9" />
