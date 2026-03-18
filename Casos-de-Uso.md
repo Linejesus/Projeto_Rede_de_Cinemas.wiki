@@ -93,7 +93,7 @@
 | Pós-condição | O cliente é registrado no banco de dados.<br>O sistema associa o cliente aos benefícios do programa fidelidade, se for o caso.<br>O cliente recebe confirmação do registro via sistema. |
 | Fluxo principal | 1. O cliente acessa a funcionalidade "Cadastrar-se".<br>2. O sistema exibe um formulário solicitando nome, e-mail, CPF e senha.<br>3. O cliente preenche os campos obrigatórios.<br>4. O cliente confirma o envio.<br>5. O sistema valida os dados.<br>6. O sistema registra o usuário no banco de dados.<br>7. O sistema envia confirmação para o cliente. |
 | Fluxo Alternativo | 1. O cliente acessa a funcionalidade "Cadastrar-se no programa de fidelidade".<br>2. O sistema exibe um formulário solicitando nome, data de nascimento, e-mail, CPF, senha, telefone.<br>3. O cliente preenche os campos obrigatórios.<br>4. O cliente confirma o envio.<br>5. O sistema valida os dados.<br>6. O sistema registra o usuário no banco de dados.<br>7. O sistema envia confirmação para o cliente. |
-| Fluxo Exceção | [FP-5a] Se o cliente não preencher os campos obrigatórios, o sistema exibe mensagem de erro destacando os campos faltantes. O fluxo retorna ao passo 2 do fluxo principal.<br><br>[FP-5b] Se o cliente já possuir cadastro, o sistema exibe mensagem de erro informando que os dados já foram armazenados.<br><br><br>[FA-5a] Se o cliente não preencher os campos obrigatórios, o sistema exibe mensagem de erro destacando os campos faltantes. O fluxo retorna ao passo 2 do fluxo principal.<br><br>[FA-5b] Se o cliente já possuir cadastro, o sistema exibe mensagem de erro informando que os dados já foram armazenados. |
+| Fluxo Exceção | [FP-5a] Se o cliente não preencher os campos obrigatórios, o sistema exibe mensagem de erro destacando os campos faltantes. O fluxo retorna ao passo 2 do fluxo principal.<br><br>[FP-5b] Se o cliente já possuir cadastro, o sistema exibe mensagem de erro informando que os dados já foram armazenados.<br><br><br>[FA-5a] Se o cliente não preencher os campos obrigatórios, o sistema exibe mensagem de erro destacando os campos faltantes. O fluxo retorna ao passo 2 do fluxo alternativo.<br><br>[FA-5b] Se o cliente já possuir cadastro, o sistema exibe mensagem de erro informando que os dados já foram armazenados. |
 
 ---
 
@@ -106,7 +106,7 @@
 | Pós-condição | O cliente pode acessar as funcionalidades de compra e benefícios. |
 | Fluxo principal | 1. O cliente acessa a funcionalidade "Login".<br>2. O sistema apresenta um formulário solicitando e-mail e senha.<br>3. O cliente preenche os campos obrigatórios.<br>4. O cliente confirma o envio.<br>5. O sistema valida os dados.<br>6. O sistema confere as informações do usuário com o banco de dados.<br>7. O sistema envia confirmação de login realizado para o cliente. |
 | Fluxo Alternativo |  |
-| Fluxo Exceção | 5a. Se o cliente não preencher os campos obrigatórios (nome, e-mail, CPF, senha), o sistema exibe mensagem de erro destacando os campos faltantes. O fluxo retorna ao passo 2.<br><br>7a. Se o usuário não possuir o cadastro, o sistema exibe mensagem de erro destacando que não encontrou o e-mail na base de dados. O fluxo direciona para o passo 1. |
+| Fluxo Exceção | 5a. Se o cliente não preencher os campos obrigatórios, o sistema exibe mensagem de erro destacando os campos faltantes. O fluxo retorna ao passo 2.<br><br>7a. Se o usuário não possuir o cadastro, o sistema exibe mensagem de erro destacando que não encontrou o e-mail na base de dados. |
 
 ---
 
